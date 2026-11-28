@@ -15,6 +15,8 @@ It produces the same deliverable every time:
 
 Typical use: documenting an orphaned or undocumented UiPath bot before migrating it to Power Automate.
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/577c02be-9709-449f-97df-4e44f6bbf318" />
+
 ## Repository layout
 
 ```
@@ -90,6 +92,3 @@ Originals are never modified or deleted. No secret value is reproduced in any ou
 unreachable logic is never described as current behaviour. Unknowns are recorded, not assumed. The bot is
 never executed against production without explicit authorisation.
 
-## Licence
-
-No licence file is included yet. Add one before making the repository public, or keep the repository private.
