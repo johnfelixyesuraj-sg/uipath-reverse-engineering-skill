@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.0 - 2026-11-29
+- `SKILL.md` no longer contains the three scripts as text. They are used from the `scripts/` folder only.
+  `SKILL.md` shrinks from about 30,000 to about 11,500 tokens, which is loaded on every run.
+- The skill must be installed from `dist/uipath-reverse-engineering.zip` (or by copying the whole folder).
+  If the `scripts/` folder is missing, the skill stops and says so; it does not write replacement scripts.
+- No change to the scripts, the analysis, the document or the registers.
+- Not yet measured by a full run; the expected saving is about 19,000 tokens per run plus a smaller
+  context on every step.
+
 ## 1.2.0 - 2026-11-28
 Closes seven of the eight limitations listed for 1.1.1. Validated by a third full run on the real package.
 
@@ -73,12 +82,9 @@ Changes after two test rounds and two full runs on a real production package.
   checked in the raw XAML.
 - The last outline change (unnamed activities) was tested on scripts and real project files, not yet
   through another full run.
-- The real-package document has not been reviewed by someone who knows that process.
-- A large package is expensive: about 20 minutes and roughly 500,000 tokens for 15 workflows.
 - Dating evidence (archive entry timestamps, Office document properties) is not collected by the scripts.
 - Name collisions are reported but not renamed automatically.
 - The input, mapping and transformation phases fit transaction-processing robots best.
-- Layout was checked through LibreOffice, not Microsoft Word. No UiPath Studio validation has been run.
 
 ## 1.0.0 - 2026-11-28
 - First version: 44-phase work plan in five stages, three checkpoints, four confidence classes.

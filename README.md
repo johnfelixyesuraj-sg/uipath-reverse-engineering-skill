@@ -15,13 +15,11 @@ It produces the same deliverable every time:
 
 Typical use: documenting an orphaned or undocumented UiPath bot before migrating it to Power Automate.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/3e3769c8-0b9c-48e8-ac20-ccfac2f4738d" />
-
 ## Repository layout
 
 ```
 uipath-reverse-engineering/        the skill (this folder is what you install)
-  SKILL.md                         instructions + the three fixed scripts embedded as text
+  SKILL.md                         instructions (the scripts are in scripts/)
   scripts/                         the same three scripts as plain files, for reading and review
     re_intake.py                   Phases 1-6: workspace, preserve, hash, extract, normalise names, duplicates
     re_xaml.py                     Phases 10-17, 30-32: static analysis; outline of every workflow in true flow order
@@ -38,9 +36,9 @@ CHANGELOG.md
 UPLOAD_TO_GITHUB.md                how to put this package into a GitHub repository
 ```
 
-`SKILL.md` embeds the scripts so the skill also works as a single file. When the `scripts/` folder is
-present (ZIP install, Claude Code), the skill uses those files directly. Both hold the same code; if you
-change one, change the other.
+The scripts are files in `scripts/` and are not repeated in `SKILL.md` (since 1.3.0), which keeps the skill
+text at about a third of its former size. Install the skill from the ZIP so that the `scripts/` folder is
+installed with it; `SKILL.md` alone does not work.
 
 ## Prerequisites
 
@@ -82,7 +80,7 @@ The full guide is in `docs/UiPath_Reverse_Engineering_Skill_Guide.pdf`.
 
 ## Status
 
-Version 1.2.0. Tested in two rounds on three synthetic packages and run three times, end to end, on one real
+Version 1.3.0. Tested in two rounds on three synthetic packages and run three times, end to end, on one real
 production package (see `tests/TEST_RESULTS.md`). Known limitations are listed in the guide and in
 `CHANGELOG.md`.
 
@@ -92,3 +90,6 @@ Originals are never modified or deleted. No secret value is reproduced in any ou
 unreachable logic is never described as current behaviour. Unknowns are recorded, not assumed. The bot is
 never executed against production without explicit authorisation.
 
+## Licence
+
+No licence file is included yet. Add one before making the repository public, or keep the repository private.
