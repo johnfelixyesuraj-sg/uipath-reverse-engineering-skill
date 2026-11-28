@@ -15,6 +15,8 @@ It produces the same deliverable every time:
 
 Typical use: documenting an orphaned or undocumented UiPath bot before migrating it to Power Automate.
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/3e3769c8-0b9c-48e8-ac20-ccfac2f4738d" />
+
 ## Repository layout
 
 ```
