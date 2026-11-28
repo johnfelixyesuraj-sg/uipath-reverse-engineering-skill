@@ -13,7 +13,7 @@ It produces the same deliverable every time:
 - process, architecture and system diagrams;
 - every statement rated **Confirmed / Strongly inferred / Possible / Unverified**.
 
-Typical use: documenting an orphaned or undocumented UiPath bot before migrating it to Power Automate.
+Typical use: documenting an orphaned or undocumented UiPath bot before enhancement or migrating it to another RPA platform.
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/577c02be-9709-449f-97df-4e44f6bbf318" />
 
