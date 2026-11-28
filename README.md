@@ -90,6 +90,3 @@ Originals are never modified or deleted. No secret value is reproduced in any ou
 unreachable logic is never described as current behaviour. Unknowns are recorded, not assumed. The bot is
 never executed against production without explicit authorisation.
 
-## Licence
-
-No licence file is included yet. Add one before making the repository public, or keep the repository private.
